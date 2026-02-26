@@ -1,1 +1,0 @@
-# vietnews-policy
